@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio - B3 TECH</title>
+  <meta name="description" content="Veja nossos projetos em tecnologia da informação e segurança digital." />
+  <link rel="icon" href="/imag/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700,900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Navegação principal">
+      <a class="logo" href="index.html" aria-label="B3 TECH - Início">B3 TECH</a>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">&#9776;</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="portfolio.html">Portfólio</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li class="has-dropdown">
+          <button class="dropdown-toggle" aria-expanded="false" aria-controls="menu-parceiros">Parceiros</button>
+          <ul id="menu-parceiros" class="dropdown" role="menu">
+            <li><a class="partner-link" href="https://www.hostgator.com.br/" target="_blank" rel="noopener noreferrer">🐊 HostGator</a></li>
+            <li><a class="partner-link" href="https://www.hostinger.com/br" target="_blank" rel="noopener noreferrer">☁️ Hostinger</a></li>
+            <li><a class="partner-link" href="https://www.godaddy.com/pt-br" target="_blank" rel="noopener noreferrer">🌐 GoDaddy</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <button class="dropdown-toggle" aria-expanded="false" aria-controls="menu-area-restrita">Área Restrita</button>
+          <ul id="menu-area-restrita" class="dropdown" role="menu">
+            <li><a href="#" class="acao-anydesk">Suporte Remoto</a></li>
+            <li><a href="cliente.html">Central do Cliente</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="portfolio-section">
+      <h1>Portfólio Completo</h1>
+      <div class="portfolio-cards">
+        <!-- Projeto 1 -->
+        <article class="card">
+          <img src="./imag/projeto1.jpg" alt="Website desenvolvido para escritório de contabilidade" loading="lazy">
+          <h3>Presença Digital para Escritório de Contabilidade</h3>
+          <h4>Mais clientes com presença digital inteligente</h4>
+          <p>Desenvolvemos um website moderno e responsivo para um escritório de contabilidade, com foco em clareza na apresentação de serviços, otimização para SEO e facilidade de contato com clientes. O projeto trouxe mais visibilidade online e ampliou o alcance da empresa.</p>
+          <p><strong>Tecnologias:</strong> HTML, CSS, JavaScript</p>
+        </article>
+
+        <!-- Projeto 2 -->
+        <article class="card">
+          <img src="./imag/projeto2.jpg" alt="Implantação de serviço AWS S3" loading="lazy">
+          <h3>Armazenamento Escalável com AWS S3</h3>
+          <h4>Dados seguros, escaláveis e acessíveis</h4>
+          <p>Implementamos um ambiente seguro e altamente escalável na nuvem AWS utilizando o Amazon S3. A solução permitiu backup automatizado, compartilhamento rápido de arquivos e redução de custos de infraestrutura.</p>
+          <p><strong>Tecnologias:</strong> AWS S3, IAM, Backup Automático</p>
+        </article>
+
+        <!-- Projeto 3 -->
+        <article class="card">
+          <img src="./imag/projeto3.jpg" alt="Administração de redes corporativas" loading="lazy">
+          <h3>Gestão Eficiente de Redes</h3>
+          <h4>Conectividade estável e desempenho máximo</h4>
+          <p>Projeto focado em administração de rede local (LAN) e WAN, com monitoramento proativo, segmentação em VLANs e políticas de acesso seguras. Garantimos alta disponibilidade e desempenho contínuo para os usuários.</p>
+          <p><strong>Tecnologias:</strong> Cisco, Mikrotik, VLANs</p>
+        </article>
+
+        <!-- Projeto 4 -->
+        <article class="card">
+          <img src="./imag/projeto4.jpg" alt="Soluções em segurança da informação" loading="lazy">
+          <h3>Proteção Avançada de Dados</h3>
+          <h4>Blindagem digital contra ameaças</h4>
+          <p>Implantamos soluções de segurança da informação incluindo firewall de última geração, VPN para conexões seguras e políticas de backup criptografado. O resultado foi um ambiente mais protegido contra ameaças cibernéticas.</p>
+          <p><strong>Tecnologias:</strong> PfSense, Firewall, VPN, Criptografia</p>
+        </article>
+
+        <!-- Projeto 5 -->
+        <article class="card">
+          <img src="./imag/projeto5.jpg" alt="Consultoria em tecnologia da informação" loading="lazy">
+          <h3>Consultoria Estratégica em TI</h3>
+          <h4>Estratégia tecnológica para crescer</h4>
+          <p>Oferecemos consultoria personalizada para alinhar a tecnologia com os objetivos de negócio. Ajudamos a identificar gargalos, reduzir custos operacionais e planejar upgrades de infraestrutura com foco em escalabilidade e inovação.</p>
+          <p><strong>Tecnologias:</strong> Análise de Infraestrutura, Planejamento de TI</p>
+        </article>
+
+        <!-- Projeto 6 -->
+        <article class="card">
+          <img src="./imag/projeto6.jpg" alt="Serviços de manutenção em computadores" loading="lazy">
+          <h3>Manutenção Completa em TI</h3>
+          <h4>Equipamentos sempre prontos para o trabalho</h4>
+          <p>Prestação de suporte técnico especializado e manutenção preventiva e corretiva em computadores corporativos. Garantimos maior vida útil dos equipamentos e produtividade para os colaboradores.</p>
+          <p><strong>Tecnologias:</strong> Hardware, Diagnóstico de Falhas, Suporte Técnico</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>&copy; 2025 B3 TECH. Todos os direitos reservados.</p></footer>
+  <script src="script.js" async></script>
+</body>
+</html>

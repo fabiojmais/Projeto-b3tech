@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cliente - B3 TECH</title>
+  <meta name="description" content="Acesso exclusivo do cliente para boletos, notas fiscais e relatórios em PDF." />
+  <link rel="icon" href="/imag/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700,900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Navegação principal">
+      <a class="logo" href="index.html" aria-label="B3 TECH - Início">B3 TECH</a>
+      <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li class="has-dropdown">
+          <button class="dropdown-toggle">Área Restrita</button>
+          <ul id="menu-area-restrita" class="dropdown">
+            <li><a href="#" class="acao-anydesk">Suporte Remoto</a></li>
+            <li><a href="cliente.html" class="active">Central do Cliente</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="cliente-section">
+      <h1>Área do Cliente</h1>
+      <p>Faça login para acessar seus <strong>boletos</strong>, <strong>notas fiscais</strong> e <strong>relatórios</strong>.</p>
+
+      <form id="login-form" class="login-form" autocomplete="on">
+        <div class="form-field">
+          <label for="usuario">Usuário</label>
+          <input id="usuario" name="usuario" type="text" required placeholder="seuusuário" />
+          <span class="error-msg"></span>
+        </div>
+        <div class="form-field">
+          <label for="senha">Senha</label>
+          <input id="senha" name="senha" type="password" required placeholder="••••••••" />
+          <span class="error-msg"></span>
+        </div>
+        <button type="submit" class="btn-primary">Entrar</button>
+      </form>
+
+      <div id="login-msg" class="alert" style="display:none;"></div>
+    </section>
+  </main>
+
+  <footer><p>&copy; 2025 B3 TECH. Todos os direitos reservados.</p></footer>
+
+  <script>
+    const backendUrl = "https://seu-backend.onrender.com"; // altere para sua API
+
+    const loginForm = document.getElementById("login-form");
+    const loginMsg = document.getElementById("login-msg");
+
+    loginForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const usuario = document.getElementById("usuario").value.trim();
+      const senha = document.getElementById("senha").value.trim();
+
+      if (!usuario || !senha) {
+        loginMsg.style.display = "block";
+        loginMsg.textContent = "Preencha usuário e senha.";
+        return;
+      }
+
+      try {
+        const res = await fetch(`${backendUrl}/api/auth/login`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ usuario, senha })
+        });
+
+        const data = await res.json();
+
+        if (res.ok) {
+          localStorage.setItem("token", data.token);
+          window.location.href = "area-restrita.html";
+        } else {
+          loginMsg.style.display = "block";
+          loginMsg.textContent = data.error || "Falha no login.";
+        }
+      } catch (err) {
+        loginMsg.style.display = "block";
+        loginMsg.textContent = "Erro de conexão com servidor.";
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Área Restrita - B3 TECH</title>
+  <meta name="description" content="Central do Cliente: boletos, notas fiscais e relatórios." />
+  <link rel="icon" href="/imag/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700,900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Navegação principal">
+      <a class="logo" href="index.html">B3 TECH</a>
+      <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li class="has-dropdown">
+          <button class="dropdown-toggle">Área Restrita</button>
+          <ul id="menu-area-restrita" class="dropdown">
+            <li><a href="#" class="acao-anydesk">Suporte Remoto</a></li>
+            <li><a href="cliente.html">Central do Cliente</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="restrita-section">
+      <h1>Área Restrita</h1>
+      <p>Bem-vindo à sua central de documentos.</p>
+
+      <!-- Container dos dados do cliente -->
+      <div id="dados-clientes" class="card info mt">
+        <div class="spinner"></div>
+        <p>Carregando seus documentos...</p>
+      </div>
+
+      <!-- Botão de logout -->
+      <button id="logout" class="btn-primary" style="margin-top:20px;">Sair</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 B3 TECH. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js" async></script>
+</body>
+</html>

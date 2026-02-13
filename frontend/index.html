@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>B3 TECH</title>
+  <meta name="description" content="Soluções em tecnologia da informação e segurança digital. B3 TECH oferece desenvolvimento web, segurança da informação e serviços em nuvem." />
+  <link rel="icon" href="./imag/favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700,900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="B3 TECH" />
+  <meta property="og:description" content="Soluções em tecnologia da informação e segurança digital." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/imag/og-image.jpg" />
+  <meta property="og:url" content="https://www.b3tech.com.br/" />
+  <!-- Security headers -->
+  <meta http-equiv="Content-Security-Policy" content="
+    default-src 'self';
+    script-src 'self';
+    style-src 'self' https://fonts.googleapis.com 'unsafe-inline';
+    font-src https://fonts.gstatic.com data:;
+    img-src 'self' data:;
+    connect-src 'self';
+    frame-ancestors 'none';
+    upgrade-insecure-requests;
+  ">
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+</head>
+<body class="home">
+  <header>
+    <nav class="navbar" aria-label="Navegação principal">
+      <a class="logo" href="index.html" aria-label="B3 TECH - Início">B3 TECH</a>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menu">&#9776;</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="portfolio.html">Portfólio</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li class="has-dropdown">
+          <button class="dropdown-toggle" aria-expanded="false" aria-controls="menu-parceiros">Parceiros</button>
+          <ul id="menu-parceiros" class="dropdown" role="menu">
+            <li><a class="partner-link" href="https://www.hostgator.com.br/" target="_blank" rel="noopener noreferrer">🐊 HostGator</a></li>
+            <li><a class="partner-link" href="https://www.hostinger.com/br" target="_blank" rel="noopener noreferrer">☁️ Hostinger</a></li>
+            <li><a class="partner-link" href="https://www.godaddy.com/pt-br" target="_blank" rel="noopener noreferrer">🌐 GoDaddy</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown">
+          <button class="dropdown-toggle" aria-expanded="false" aria-controls="menu-area-restrita">Área Restrita</button>
+          <ul id="menu-area-restrita" class="dropdown" role="menu">
+            <li><a href="#" class="acao-anydesk">Suporte Remoto</a></li>
+            <li><a href="cliente.html">Central do Cliente</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Seção inicial -->
+    <section class="home-section">
+      <h1>Bem-vindo à B3 TECH</h1>
+      <p>Soluções em tecnologia da informação e segurança digital.</p>
+      <a href="contato.html" class="btn-primary">Fale Conosco</a>
+
+      <div class="cards-home">
+        <article class="card"><div class="card-icon">💻</div><h2>Desenvolvimento Web</h2><p>Sites e sistemas personalizados para empresas.</p></article>
+        <article class="card"><div class="card-icon">🔒</div><h2>Segurança da Informação</h2><p>Proteção de dados e infraestrutura de TI segura.</p></article>
+        <article class="card"><div class="card-icon">☁️</div><h2>Serviços em Nuvem</h2><p>Implantação e gerenciamento de soluções cloud.</p></article>
+        <article class="card"><div class="card-icon">📈</div><h2>Consultoria em TI</h2><p>Planejamento e implementação sob medida.</p></article>
+        <article class="card"><div class="card-icon">🌐</div><h2>Administração de Redes</h2><p>Gerenciamento de redes e servidores.</p></article>
+        <article class="card"><div class="card-icon">🔧</div><h2>Manutenção</h2><p>Suporte preventivo e corretivo em equipamentos.</p></article>
+        <article class="card"><div class="card-icon">📞</div><h2>Suporte</h2><p>Atendimento remoto e presencial ágil.</p></article>
+        <article class="card"><div class="card-icon">🔄</div><h2>Backups Automáticos</h2><p>Cópias seguras na nuvem e local.</p></article>
+      </div>
+    </section>
+
+    <!-- Destaques do Portfólio -->
+    <section id="portfolio-home" class="portfolio-section-home">
+      <h2>Destaques do Portfólio</h2>
+      <div class="portfolio-cards-home">
+        <!-- Novo Projeto Psicólogo -->
+        <article class="card">
+          <img src="./imag/projeto-psicologo.jpg" alt="Website para Psicólogo" loading="lazy">
+          <h3>Website para Psicólogo</h3>
+          <p>Projeto moderno e responsivo desenvolvido para profissionais da área de psicologia, com foco em acessibilidade e usabilidade.</p>
+          <a href="https://fabiojmais.github.io/Projeto-Psicologo/" target="_blank" class="btn-primary">Veja mais Projetos</a>
+        </article>
+
+        <!-- Projeto 2 -->
+        <article class="card">
+          <img src="./imag/projeto2.jpg" alt="Serviço em nuvem AWS S3" loading="lazy">
+          <h3>Armazenamento Escalável com AWS S3</h3>
+          <p>Solução em nuvem que garante segurança, escalabilidade e redução de custos.</p>
+          <a href="portfolio.html" class="btn-primary">Veja mais Projetos</a>
+        </article>
+
+        <!-- Projeto 3 -->
+        <article class="card">
+          <img src="./imag/projeto3.jpg" alt="Administração de redes" loading="lazy">
+          <h3>Gestão Eficiente de Redes</h3>
+          <p>Administração de LAN e WAN com monitoramento e alta disponibilidade.</p>
+          <a href="portfolio.html" class="btn-primary">Veja mais Projetos</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>&copy; 2025 B3 TECH. Todos os direitos reservados.</p></footer>
+  <script src="script.js" async></script>
+</body>
+</html>
